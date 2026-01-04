@@ -1,9 +1,9 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import AdultingSessions from './AdultingSessions.jsx';
+import WellbeingSessions from './WellbeingSessions.jsx';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <AdultingSessions />
+    <WellbeingSessions />
   </React.StrictMode>
 );
